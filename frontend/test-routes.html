@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Route Test</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .success { color: green; }
+        .error { color: red; }
+        a { display: block; margin: 10px; padding: 10px; background: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <h1>ICIMS Route Tester</h1>
+    
+    <h2>Click each link - they should NOT show 404:</h2>
+    
+    <a href="http://localhost:3000/">🏠 Home</a>
+    <a href="http://localhost:3000/login">🔐 Login</a>
+    <a href="http://localhost:3000/register">📝 Register</a>
+    <a href="http://localhost:3000/about">ℹ️ About</a>
+    <a href="http://localhost:3000/contact">📞 Contact</a>
+    
+    <h2>After Login, these should work:</h2>
+    <a href="http://localhost:3000/student/dashboard">👨‍🎓 Student Dashboard</a>
+    <a href="http://localhost:3000/company/dashboard">🏢 Company Dashboard</a>
+    <a href="http://localhost:3000/admin/dashboard">👑 Admin Dashboard</a>
+    
+    <script>
+        console.log('✅ Route tester loaded');
+    </script>
+</body>
+</html>
